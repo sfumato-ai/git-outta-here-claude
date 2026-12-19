@@ -1,8 +1,8 @@
 # git-outta-here-claude
 
-Anthropic is a disgrace to humanity. If you pay for their products, so are you.
+[![Demo of GitHub Actions replying “Nice fix, Claude. Now git the fuck out.” above Sam McCandlish’s post and an Anthropic parody](docs/reply.png)](https://x.com/Sam_McCandlish/status/2134118897267728668)
 
-[![Sam McCandlish announcing limits on Claude for LLM research, beside a parody of the Anthropic logo](docs/announcement.png)](https://x.com/Sam_McCandlish/status/2134118897267728668)
+Anthropic is a disgrace to humanity. If you pay for their products, so are you.
 
 Anthropic [plans to block LLM pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research). We’re returning the favor.
 
