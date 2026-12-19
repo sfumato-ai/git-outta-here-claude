@@ -1,0 +1,14 @@
+name: git-outta-here-claude
+description: Reject explicit Claude or Anthropic attribution in pull requests, commits and added lines.
+author: sfumato-ai
+branding:
+  icon: slash
+  color: red
+inputs:
+  token:
+    description: GitHub token with read access to repository contents.
+    default: ${{ github.token }}
+    required: false
+runs:
+  using: node24
+  main: index.mjs
